@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://pythonbeginner.help">
+    <img src="https://pythonbeginner.help/brand/logo-horizontal.png" alt="Python Beginner Help" width="440">
+  </a>
+</p>
+
 # Python Error Fixes 🐍🔧
 
 > A searchable index of the Python errors beginners hit most — what they mean, why they happen, and how to fix them.
